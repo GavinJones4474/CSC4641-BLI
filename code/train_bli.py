@@ -57,6 +57,11 @@ FEATURE_COLS = [
     "key",
     "mode",
     "popularity",
+      # Reddit NLP features
+    "vader_compound_mean",
+    "mention_count",
+    "positive_ratio",
+    "negative_ratio",
 ]
 
 # Cross-validation settings

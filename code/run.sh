@@ -37,4 +37,4 @@ echo ""
 echo "Press Ctrl+C to stop the app."
 echo ""
 
-python3 -m streamlit run app.py
+python3 -m streamlit run app_nlp.py

@@ -37,6 +37,6 @@ echo.
 echo Press Ctrl+C in this window to stop the app.
 echo.
 
-python -m streamlit run app.py --server.headless false
+python -m streamlit run app_nlp.py --server.headless false
 
 pause

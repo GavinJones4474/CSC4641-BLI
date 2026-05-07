@@ -1,3 +1,7 @@
+# CSC 4641 001 Term Spring 2026 NLP CONCERT ENGAGEMENT PREDICTOR SYSTEM
+# J.Jones T.Kettner
+# MSOE
+# Professor Jones
 # BLI Project - Python Dependencies
 # Install with: pip install -r requirements.txt
 
@@ -8,3 +12,4 @@ pandas>=2.0.0
 numpy>=1.24.0
 requests>=2.31.0
 python-dotenv>=0.21.0
+textblob>=0.17.1
